@@ -5,7 +5,7 @@ const Button = ({ text, onClick, disabled }) => {
     <button
       onClick={onClick}
       disabled={disabled}
-      className={`w-full py-[10px] flex justify-center items-center rounded-[4px] mt-1 text-[14px] font-medium transition-all
+      className={`w-full py-[10px] flex justify-center items-center rounded-[4px] mt-3 text-[14px] font-medium transition-all
         ${
           disabled
             ? "bg-[#FFD84D] text-[#9E9E9E] cursor-not-allowed"
